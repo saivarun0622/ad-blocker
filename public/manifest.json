@@ -2,5 +2,23 @@
    "manifest_version":3,
    "name": "Ad Blocker",
    "version":"1.0",
-   "description": "My Custom Extension used for blocking ads"
+   "description": "My Custom Extension used for blocking ads",
+
+   "action":{
+      "default_popup":"index.html",
+      "default_title":"Ad-blocker",
+      "default_icon":"lock.png"
+   },
+
+   "permissions":["declarativeNetRequest"],
+
+   "declarative_net_request":{
+      "rule_resources":[
+         {
+            "id":"ads",
+            "enabled":true,
+            "path":"rules.json"
+         }
+      ]
+   }
 }
