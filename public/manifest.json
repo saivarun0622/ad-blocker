@@ -1,12 +1,12 @@
 {
    "manifest_version":3,
-   "name": "Ad Blocker",
+   "name": "ASV's Blocker",
    "version":"1.0",
-   "description": "My Custom Extension used for blocking ads",
+   "description": "ASV's custom ad-blocking extension",
 
    "action":{
       "default_popup":"index.html",
-      "default_title":"Ad-blocker",
+      "default_title":"ad-blocker",
       "default_icon":"lock.png"
    },
 
