@@ -2,22 +2,25 @@
 import { useEffect } from "react"
 
 function Toggle({ isEnabled, flip }) {
-   
+
    useEffect(() => {
-      if (chrome !== "undefined" && chrome.declarativeNetRequest){
+      if (chrome !== "undefined" && chrome.declarativeNetRequest) {
          chrome.declarativeNetRequest.getEnabledRulesets((ruleIds) => {
             flip(ruleIds.includes("block-ads"));
          })
+         chrome.declarativeNetRequest.setExtensionActionOptions({
+            displayActionCountAsBadgeText: true,
+         });
       }
    }, [])
 
-   
-   const flipSwitch = async() => {
+
+   const flipSwitch = async () => {
       flip(!isEnabled)
-      if (chrome && chrome.declarativeNetRequest){
+      if (chrome && chrome.declarativeNetRequest) {
          chrome.declarativeNetRequest.updateEnabledRulesets({
-            enableRulesetIds : !isEnabled ? ["block-ads"] : [],
-            disableRulesetIds : !isEnabled ? [] : ["block-ads"],
+            enableRulesetIds: !isEnabled ? ["block-ads"] : [],
+            disableRulesetIds: !isEnabled ? [] : ["block-ads"],
          });
       }
    };

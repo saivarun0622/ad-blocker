@@ -10,7 +10,7 @@
       "default_icon":"lock.png"
    },
 
-   "permissions":["declarativeNetRequest"],
+   "permissions":["declarativeNetRequest", "declarativeNetRequestFeedback"],
 
    "declarative_net_request":{
       "rule_resources":[
