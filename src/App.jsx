@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <h1 className="text-3xl text-[whitesmoke] font-sans font-semibold text-center mt-2">Ad-Blocker</h1>
+      <h1 className="text-3xl text-[whitesmoke] font-[cursive] font-semibold text-center mt-2">SV's Blocker</h1>
         <Toggle {...{isEnabled,flip}}/>
     </>
   )

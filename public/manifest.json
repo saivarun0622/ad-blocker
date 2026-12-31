@@ -1,6 +1,6 @@
 {
    "manifest_version":3,
-   "name": "ASV's Blocker",
+   "name": "SV's Blocker",
    "version":"1.0",
    "description": "ASV's custom ad-blocking extension",
 
@@ -16,7 +16,7 @@
       "rule_resources":[
          {
             "id":"block-ads",
-            "enabled":true,
+            "enabled":false,
             "path":"rules.json"
          }
       ]
