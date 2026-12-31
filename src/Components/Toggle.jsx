@@ -16,11 +16,12 @@ function Toggle({ isEnabled, flip }) {
 
 
    const flipSwitch = async () => {
-      flip(!isEnabled)
+      const selectedState = !isEnabled
+      flip(selectedState)
       if (chrome && chrome.declarativeNetRequest) {
          chrome.declarativeNetRequest.updateEnabledRulesets({
-            enableRulesetIds: !isEnabled ? ["block-ads"] : [],
-            disableRulesetIds: !isEnabled ? [] : ["block-ads"],
+            enableRulesetIds: selectedState ? ["block-ads"] : [],
+            disableRulesetIds: selectedState ? [] : ["block-ads"],
          });
       }
    };
