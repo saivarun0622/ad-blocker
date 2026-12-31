@@ -15,7 +15,7 @@
    "declarative_net_request":{
       "rule_resources":[
          {
-            "id":"ads",
+            "id":"block-ads",
             "enabled":true,
             "path":"rules.json"
          }
