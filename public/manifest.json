@@ -29,7 +29,18 @@
          "matches":["<all_urls>"],
          "js":["no-popups.js"],
          "world":"MAIN",
-         "run_at":"document_start"
+         "run_at":"document_start",
+         "all_frames":true,
+         "match_origin_as_fallabck":true
+      },
+      
+      {
+         "matches":["<all_urls>"],
+         "js":["no_inscreen_traps.js"],
+         "world":"MAIN",
+         "run_at":"document_start",
+         "all_frames":true,
+         "match_origin_as_fallabck":true
       }
    ],
 
