@@ -16,7 +16,13 @@
       "default_icon":"lock.png"
    },
 
-   "permissions":["declarativeNetRequest", "declarativeNetRequestFeedback"],
+   "permissions":["declarativeNetRequest", "declarativeNetRequestFeedback","webNavigation"],
+
+   "hotst_permissions":["<all_urls>"],
+
+   "background":{
+      "service_worker":"background.js"
+   },
 
    "declarative_net_request":{
       "rule_resources":[
